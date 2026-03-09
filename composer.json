@@ -1,0 +1,57 @@
+{
+    "name": "codersandip/laravel-audit-pro",
+    "description": "An advanced activity and audit logging system for Laravel applications with admin UI, export, and queue support.",
+    "keywords": ["laravel", "audit", "activity-log", "logging", "observer", "admin"],
+    "homepage": "https://github.com/codersandip/laravel-audit-pro",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sandip",
+            "email": "codersandip@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0",
+        "illuminate/database": "^9.0|^10.0|^11.0|^12.0",
+        "illuminate/http": "^9.0|^10.0|^11.0|^12.0",
+        "illuminate/queue": "^9.0|^10.0|^11.0|^12.0",
+        "jenssegers/agent": "^2.6"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Codersandip\\AuditPro\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Codersandip\\AuditPro\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Codersandip\\AuditPro\\AuditProServiceProvider"
+            ],
+            "aliases": {
+                "AuditPro": "Codersandip\\AuditPro\\Facades\\AuditPro"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
